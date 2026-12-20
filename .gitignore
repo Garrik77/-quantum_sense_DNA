@@ -1,0 +1,12 @@
+# Резервная копия старого ДНК (артефакт — не выкладывать)
+backup_20260503_144114/
+
+# Python
+__pycache__/
+*.pyc
+
+# ОС / редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
